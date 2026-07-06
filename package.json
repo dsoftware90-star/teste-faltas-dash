@@ -1,0 +1,22 @@
+{
+  "name": "dashboard-executivo-faltas-local",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Scripts locais para rodar o Dashboard Executivo de Faltas com FastAPI e React/Vite.",
+  "scripts": {
+    "setup": "npm run setup:backend && npm run setup:frontend",
+    "setup:backend": "python3 -m pip install --user --break-system-packages -r backend/requirements.txt",
+    "setup:frontend": "npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "python3 -m uvicorn app.main:app --reload --app-dir backend --host 0.0.0.0 --port 8000",
+    "dev:frontend": "npm --prefix frontend run dev -- --port 5173",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "PYTHONPATH=backend python3 -m pytest backend/tests -q",
+    "test:frontend": "npm --prefix frontend test",
+    "build": "npm --prefix frontend run build",
+    "check": "npm run test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

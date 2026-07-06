@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+.vite/
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+coverage/
+.DS_Store

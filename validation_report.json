@@ -1,0 +1,187 @@
+{
+  "total_registros_original": 203,
+  "total_registros_limpo": 203,
+  "total_colaboradores_unicos_id": 52,
+  "total_colaboradores_unicos_nome": 52,
+  "periodo_minimo_faltas": "2026-04-16 07:00:00",
+  "periodo_maximo_faltas": "2026-05-15 13:30:00",
+  "registros_por_tipo_falta": {
+    "horista_aula_periodo": 129,
+    "ocorrencia_dia": 74
+  },
+  "soma_quantidade_por_tipo": {
+    "ocorrencia_dia": 74.0,
+    "horista_aula_periodo": 461.0
+  },
+  "faltas_aprovadas": 203,
+  "faltas_processadas": 0,
+  "faltas_aprovadas_nao_processadas": 203,
+  "registros_sem_motivo": 60,
+  "registros_sem_justificativa": 0,
+  "registros_data_inconsistente": 2,
+  "problemas_qualidade": {
+    "periodo_datas_invalido": 2,
+    "motivo_ausente": 60,
+    "justificativa_ausente": 0,
+    "colaborador_ausente": 0,
+    "matricula_ausente": 0,
+    "quantidade_zero_ou_nula": 0,
+    "falta_aprovada_nao_processada": 203,
+    "falta_horas_sem_salario_hora": 0,
+    "total_com_qualquer_problema": 62
+  },
+  "top_10_colaboradores_por_registros": [
+    {
+      "nome": "CRISTIANE MARIA CHAVES ALMEIDA",
+      "registros": 39
+    },
+    {
+      "nome": "ANTONIO ZILTON HERCULES DA SILVA",
+      "registros": 20
+    },
+    {
+      "nome": "LEONARDO DE ASSIS OLIVEIRA",
+      "registros": 19
+    },
+    {
+      "nome": "ZENAIDE FREIRES CAVALCANTE",
+      "registros": 12
+    },
+    {
+      "nome": "SARA BEATRIZ COELHO BESSA",
+      "registros": 11
+    },
+    {
+      "nome": "CHRISTOPHER PHILLIP MESQUITA",
+      "registros": 10
+    },
+    {
+      "nome": "ELAINE BEZERRA PITOMBEIRA",
+      "registros": 7
+    },
+    {
+      "nome": "KEDMA ROBERTA NUNES OLIVEIRA LOUREIRO LIMA",
+      "registros": 4
+    },
+    {
+      "nome": "LUANNA MARTINS ARAUJO",
+      "registros": 4
+    },
+    {
+      "nome": "HENRIQUE DOS SANTOS BARROS",
+      "registros": 4
+    }
+  ],
+  "top_10_colaboradores_por_quantidade_ocorrencia": [
+    {
+      "nome": "ZENAIDE FREIRES CAVALCANTE",
+      "quantidade": 12.0
+    },
+    {
+      "nome": "ELAINE BEZERRA PITOMBEIRA",
+      "quantidade": 7.0
+    },
+    {
+      "nome": "LUANNA MARTINS ARAUJO",
+      "quantidade": 4.0
+    },
+    {
+      "nome": "HENRIQUE DOS SANTOS BARROS",
+      "quantidade": 4.0
+    },
+    {
+      "nome": "JOSE IGOR OLIVEIRA SILVA",
+      "quantidade": 3.0
+    },
+    {
+      "nome": "VICTOR CARNEIRO ARAUJO",
+      "quantidade": 3.0
+    },
+    {
+      "nome": "MONICA FERREIRA ALBUQUERQUE",
+      "quantidade": 3.0
+    },
+    {
+      "nome": "LETICIA MORAIS",
+      "quantidade": 3.0
+    },
+    {
+      "nome": "FRANCISCO JOSE RODRIGUES MOITA",
+      "quantidade": 3.0
+    },
+    {
+      "nome": "ERIVANDO DE SOUSA SILVA",
+      "quantidade": 3.0
+    }
+  ],
+  "top_10_colaboradores_por_quantidade_horas": [
+    {
+      "nome": "CRISTIANE MARIA CHAVES ALMEIDA",
+      "quantidade": 156.0
+    },
+    {
+      "nome": "ANTONIO ZILTON HERCULES DA SILVA",
+      "quantidade": 80.0
+    },
+    {
+      "nome": "LEONARDO DE ASSIS OLIVEIRA",
+      "quantidade": 66.0
+    },
+    {
+      "nome": "SARA BEATRIZ COELHO BESSA",
+      "quantidade": 27.0
+    },
+    {
+      "nome": "PATRICK DE ARAUJO SILVA",
+      "quantidade": 25.0
+    },
+    {
+      "nome": "KEDMA ROBERTA NUNES OLIVEIRA LOUREIRO LIMA",
+      "quantidade": 20.0
+    },
+    {
+      "nome": "CHRISTOPHER PHILLIP MESQUITA",
+      "quantidade": 16.0
+    },
+    {
+      "nome": "GUSTAVO DE CARVALHO MOURAO",
+      "quantidade": 12.0
+    },
+    {
+      "nome": "WLADYANE PONTES FERREIRA",
+      "quantidade": 9.0
+    },
+    {
+      "nome": "THAYS ESTEFHANY LIMA ARRUDA",
+      "quantidade": 7.0
+    }
+  ],
+  "distribuicao_por_motivo": {
+    "NULO": 60,
+    "15": 130,
+    "17": 12,
+    "18": 1
+  },
+  "distribuicao_por_status_documento": {
+    "AP": 203
+  },
+  "distribuicao_categoria_justificativa": {
+    "ATESTADO_MEDICO": 190,
+    "NAO_DESCONTAR": 5,
+    "RELACIONADO_SAUDE": 4,
+    "OUTRO": 4
+  },
+  "validacao_colunas_duplicadas": {
+    "colunas_analisadas": [
+      "lcr_lack_id-2",
+      "lcr_datelack-2",
+      "processed-2"
+    ],
+    "status_remocao": "Removidas da base limpa",
+    "valores_eram_identicos": {
+      "lcr_lack_id": true,
+      "lcr_datelack": true,
+      "processed": true
+    }
+  }
+}
